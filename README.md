@@ -2,19 +2,20 @@
 
 # 🛡️ XAI-SecOps+: Explainable AI-Powered Cloud Security & Threat Detection Platform
 
-[![AWS](https://shields.io)](https://amazon.com)
-[![React](https://shields.io)](https://reactjs.org)
-[![Python](https://shields.io)](https://python.org)
-[![Deep Learning](https://shields.io)](#13-machine-learning-workflow)
-[![Explainable AI](https://shields.io)](#14-explainable-ai-implementation)
-[![Status](https://shields.io)](#18-project-roadmap)
+<p>
+  <img src="https://img.shields.io/badge/AWS-Cloud%20Security-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS">
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React">
+  <img src="https://img.shields.io/badge/Python-Backend-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Deep%20Learning-DAE%20%2B%20Transformer-8B5CF6?style=for-the-badge&logo=tensorflow&logoColor=white" alt="Deep Learning">
+  <img src="https://img.shields.io/badge/Explainable%20AI-SHAP%20%2B%20LIME-10B981?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Explainable AI">
+  <img src="https://img.shields.io/badge/Status-Active%20Development-FFA500?style=for-the-badge&logo=github&logoColor=white" alt="Active Development">
+</p>
 
 **Detect Cloud Threats • Explain Every Alert • Automate Incident Response**
 
 [Overview](#-2-project-overview) • [Architecture](#-6-system-architecture) • [Tech Stack](#-7-technology-stack) • [Setup](#-9-installation-and-setup) • [ML & XAI](#-13-machine-learning-workflow) • [Roadmap](#-18-project-roadmap)
 
 </div>
-
 ---
 
 > [!IMPORTANT]
